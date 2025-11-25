@@ -60,7 +60,7 @@ const Register = ({ switchForm }) => {
 
   return (
     <div className="bg-white p-8 rounded-lg shadow-md border-gray-200">
-      <h2 className="text-2xl foont-bold mb-6 text-center text-gray-800">
+      <h2 className="text-2xl font-bold mb-6 text-center text-gray-800">
         Crear Cuenta
       </h2>
 
