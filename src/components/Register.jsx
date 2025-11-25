@@ -1,4 +1,5 @@
-import { use } from "react";
+import { useState } from "react";
+
 
 const Register = ({ switchForm }) => {
   const [formData, setFormData] = useState({

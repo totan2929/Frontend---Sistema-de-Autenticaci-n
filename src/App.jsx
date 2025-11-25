@@ -1,16 +1,16 @@
-import React, { useEffect, useState } from "react";
-
+import { useEffect, useState } from "react";
+import Login from "./components/Login";
+import Register from "./components/Register";
 const API_URL = import.meta.env.VITE_API_BASE_URL;
 
 
 function App() {
-
+const [isLogin, setIsLogin] = useState(true)
   const testApi = async () => {
     try {
       const response = await fetch(`${API_URL}`);
       const data = await response.json();
       console.log(data);
-      setLoading(false);
     } catch (error) {
       console.error('Error fetching API:', error);
     }
@@ -23,8 +23,16 @@ function App() {
   }, []);
   
   return (
-    <div>
-      <h1 className="text-3xl font-bold underline">Hello world!</h1>
+    <div className="min-h-screen bg-gray-100 flex flex-col items-center justify-center py-10 px-4">
+      <h1 className="text-4xl font-bold text-blue-800 mb-8">Sistema de Autenticación</h1>
+      <div>
+        {isLogin ? (
+          <Login switchForm={() => setIsLogin(false)} />
+        ) : (
+          <Register switchForm={() => setIsLogin(true)} />
+        )}
+      </div>
+      
     </div>
   );
 }
