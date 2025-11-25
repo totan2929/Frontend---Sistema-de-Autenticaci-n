@@ -1,16 +1,73 @@
-# React + Vite
+Frontend - Sistema de Autenticación
+======================================
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interfaz de usuario moderna y responsiva construida con React y Vite. Permite a los usuarios registrarse e iniciar sesión consumiendo la API del backend. Incluye manejo de estados de carga, validaciones y diseño con Tailwind CSS.
 
-Currently, two official plugins are available:
+Imágenes
+----------
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Login
+![Vista previa de Frontend - Sistema de Autenticación Login](assets/login-1.png)
 
-## React Compiler
+![Vista previa de Frontend - Sistema de Autenticación Login Prueba](assets/login-2.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+Registro
+![Vista previa de Frontend - Sistema de Autenticación Register](assets/register-1.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Vista previa de Frontend - Sistema de Autenticación Register Prueba](assets/register-2.png)
+
+Tecnologías y Herramientas
+------------------------------
+
+*   **Framework:** React 19
+    
+*   **Build Tool:** Vite
+    
+*   **Estilos:** Tailwind CSS
+    
+*   **Http Client:** Fetch API (Nativo)
+    
+*   **Control de Estado:** React Hooks (useState, useEffect)
+    
+
+Instalación y Ejecución
+--------------------------
+
+1.  git clone cd frontend
+    
+2.  npm install
+    
+3.  \# URL Base para las peticiones de autenticación URL=http://localhost:3001/api/v1/auth/# URL Base para probar la conexión con el servidor URL=http://localhost:3001
+    
+4.  npm run dev
+    
+
+Funcionalidades
+-----------------
+
+*   ✅ **Toggle de Formularios:** Cambio suave entre Login y Registro sin recargar.
+    
+*   ✅ **Feedback Visual:** Mensajes de éxito (verde) y error (rojo) dinámicos.
+    
+*   ✅ **Loading State:** Deshabilitación de botones e indicadores de carga durante peticiones API.
+    
+*   ✅ **Persistencia:** Limpieza automática de formularios tras un registro exitoso.
+    
+
+Autor
+--------
+
+**Jonathan Cañola Salazar**
+
+*   Estudiante Ingeniería de Software - Semestre V
+    
+*   Materia: Programación IV
+    
+*   Universidad: CIAF
+    
+
+📄 Licencia
+-----------
+
+Este proyecto está licenciado bajo la [Licencia MIT](LICENSE).
